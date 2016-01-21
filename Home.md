@@ -1,4 +1,4 @@
-This is a system for an optical spectrograph. A prototype is actually working but not yet fully documentated here. It is also not planned to put the first design, which is a wooden box with prism, entrance slit and linear CCD here. Instead a new design consisting of a 3D printed case shall be given.
+This is a system for an low cost optical spectrograph. A prototype is actually working but not yet fully documentated here. It is also not planned to put the first design, which is a wooden box with prism, entrance slit and linear CCD here. Instead a new design consisting of a 3D printed case shall be given.
 
 The sensor is actually a ILX554B linear CCD, but as Sony stoped the production it will be later replaced by a different sensor. The CCD is read by an ATMega8 microprocessor. Using an serial interface it is connected to a computer (USB to serial interfaces do work). A Java program utilizes the RXTX package to connect to the device.
 
