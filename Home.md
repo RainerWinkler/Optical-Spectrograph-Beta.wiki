@@ -4,9 +4,9 @@ The sensor is actually a ILX554B linear CCD, but as Sony stoped the production i
 
 Main components are:
 
-1. Board to connect linear CCD - not yet posted here
+1. Board to connect linear CCD - posted here in a simple form (scan of sketch and pictures)
 
-2. Board with ATMega 8 - not yet posted here
+2. Board with ATMega 8 - posted here in a simple form (scan of sketch and pictures)
 
 3. C programm for the ATMega 8 - posted here
 
